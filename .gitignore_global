@@ -1,0 +1,27 @@
+# Vim
+*.swp
+home/.vim/.netrwhist
+
+# Editors and IDEs
+*.code-workspace
+.elixir_ls
+.idea
+.vscode
+
+# dotenv-rails
+.env*.*local
+
+# Pythonn
+*.egg-info
+__pycache__
+.pytest_cache
+
+# Terraform
+.terraform
+
+# Other
+.DS_Store
+*.drawio.bkp
+*.drawio.dtmp
+.ignore
+.ignore-*
