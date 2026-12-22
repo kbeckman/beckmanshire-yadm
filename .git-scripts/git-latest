@@ -6,7 +6,8 @@ require 'ostruct'
 class GitLatestOptions 
   
   def self.current_branch
-    branch = `git rev-parse --abbrev-ref HEAD`.rstrip
+    branch = `git rev-parse --abbrev-ref HEAD`
+    branch.rstrip
   end
 
   def self.parse(args)
